@@ -11,7 +11,7 @@
     "status": "Unknown",
     "date": "15 to 16 January 2027",
     "sourceUrl": "https://www.cb.cityu.edu.hk/careerdevelopment/news/events/eventDetails/?id=40537",
-    "verified": "2026-12-17T23:42:00.803Z"
+    "verified": "2026-12-18T23:46:25.362Z"
   },
   {
     "id": "cityu-ee8303037c3786ad",
@@ -27,7 +27,7 @@
     "startDate": "2027-01-08",
     "endsAt": "2027-01-08T23:59:59+08:00",
     "sourceUrl": "https://www.cb.cityu.edu.hk/careerdevelopment/news/events/eventDetails/?id=40536",
-    "verified": "2026-12-17T23:42:00.360Z"
+    "verified": "2026-12-18T23:46:24.995Z"
   },
   {
     "id": "cityu-d53b1338ac259fa4",
@@ -41,7 +41,7 @@
     "status": "Unknown",
     "date": "6 to 26 January 2027",
     "sourceUrl": "https://www.cb.cityu.edu.hk/careerdevelopment/news/events/eventDetails/?id=40541",
-    "verified": "2026-12-17T23:41:59.957Z"
+    "verified": "2026-12-18T23:46:24.503Z"
   },
   {
     "id": "cityu-85e9c1f641d4ca41",
@@ -57,7 +57,7 @@
     "startDate": "2026-12-31",
     "endsAt": "2026-12-31T23:59:59+08:00",
     "sourceUrl": "https://www.cb.cityu.edu.hk/careerdevelopment/news/events/eventDetails/?id=38084",
-    "verified": "2026-12-17T23:41:59.560Z"
+    "verified": "2026-12-18T23:46:24.067Z"
   },
   {
     "id": "hkust-21f44e74b6370e0e",
@@ -70,7 +70,7 @@
     "tags": [],
     "status": "Unknown",
     "sourceUrl": "https://calendar.hkust.edu.hk/events/students-wellness-day-knitted-christmas-wreath-workshop",
-    "verified": "2026-12-17T23:41:57.540Z",
+    "verified": "2026-12-18T23:46:22.552Z",
     "date": "23 December 2026",
     "startDate": "2026-12-23",
     "time": "12:00pm – 2:00pm",
@@ -82,141 +82,6 @@
       }
     ],
     "endsAt": "2026-12-23T14:00:00+08:00"
-  },
-  {
-    "id": "ec-bfc660a4790a6c18",
-    "cities": [
-      "Hong Kong"
-    ],
-    "category": "Other",
-    "title": "全国大学生电子商务“创新、创意及创业”挑战赛（简称三创赛）",
-    "org": "HKUST Entrepreneurship Center",
-    "tags": [],
-    "status": "Unknown",
-    "deadline": "2027-01-20T15:59:59Z",
-    "deadlineLabel": "20 Jan 2027 - 23:59",
-    "sourceUrl": "https://ec.hkust.edu.hk/events/quanguodaxueshengdianzishangwuchuangxinchuangyijichuangyetiaozhansaijianchengsanchuangsai",
-    "verified": "2026-12-17T23:41:58.189Z"
-  },
-  {
-    "id": "ec-a6fe377b16d19b51",
-    "cities": [
-      "Hong Kong"
-    ],
-    "category": "Other",
-    "title": "YDC Dare To Change Business Pitch Competition",
-    "org": "HKUST Entrepreneurship Center",
-    "tags": [],
-    "status": "Unknown",
-    "deadline": "2027-01-29T09:00:00Z",
-    "deadlineLabel": "29 Jan 2027 - 17:00",
-    "sourceUrl": "https://ec.hkust.edu.hk/events/ydc-dare-change-business-pitch-competition-0",
-    "verified": "2026-12-17T23:41:58.189Z"
-  },
-  {
-    "id": "ec-376b9c98a7db9500",
-    "cities": [
-      "Hong Kong"
-    ],
-    "category": "Other",
-    "title": "2027 Rice Business Plan Competition",
-    "org": "HKUST Entrepreneurship Center",
-    "tags": [],
-    "status": "Unknown",
-    "deadline": "2027-01-29T15:59:00Z",
-    "deadlineLabel": "29 Jan 2027 - 23:59",
-    "sourceUrl": "https://ec.hkust.edu.hk/events/2027-rice-business-plan-competition",
-    "verified": "2026-12-17T23:41:58.189Z"
-  },
-  {
-    "id": "ec-d5f4352f0d0fc03f",
-    "cities": [
-      "Hong Kong"
-    ],
-    "category": "Other",
-    "title": "HKUST Dream Builder",
-    "org": "HKUST Entrepreneurship Center",
-    "tags": [],
-    "status": "Unknown",
-    "deadline": "2026-12-27T15:59:59Z",
-    "deadlineLabel": "27 Dec 2026 - 23:59",
-    "sourceUrl": "https://ec.hkust.edu.hk/events/hkust-dream-builder",
-    "verified": "2026-12-17T23:41:58.189Z"
-  },
-  {
-    "id": "ec-19715a36f51791f7",
-    "cities": [
-      "Hong Kong"
-    ],
-    "category": "Other",
-    "title": "Chan Dang Foundation Social Entrepreneurship Award",
-    "org": "HKUST Entrepreneurship Center",
-    "tags": [],
-    "status": "Unknown",
-    "deadline": "2026-12-27T15:59:59Z",
-    "deadlineLabel": "27 Dec 2026 - 23:59",
-    "sourceUrl": "https://ec.hkust.edu.hk/events/chan-dang-foundation-social-entrepreneurship-award-0",
-    "verified": "2026-12-17T23:41:58.189Z"
-  },
-  {
-    "id": "ec-3b30c011bfce67d3",
-    "cities": [
-      "Hong Kong"
-    ],
-    "category": "Other",
-    "title": "MIT Climate & Energy PRIZE",
-    "org": "HKUST Entrepreneurship Center",
-    "tags": [],
-    "status": "Unknown",
-    "deadline": "2027-01-04T15:59:59Z",
-    "deadlineLabel": "04 Jan 2027 - 23:59",
-    "sourceUrl": "https://ec.hkust.edu.hk/events/mit-climate-energy-prize",
-    "verified": "2026-12-17T23:41:58.189Z"
-  },
-  {
-    "id": "ec-2af38915c6e92d8f",
-    "cities": [
-      "Hong Kong"
-    ],
-    "category": "Other",
-    "title": "Hong Kong Techathon+ 11th Edition",
-    "org": "HKUST Entrepreneurship Center",
-    "tags": [],
-    "status": "Unknown",
-    "deadline": "2027-01-11T15:59:59Z",
-    "deadlineLabel": "11 Jan 2027 - 23:59",
-    "sourceUrl": "https://ec.hkust.edu.hk/events/hong-kong-techathon-11th-edition",
-    "verified": "2026-12-17T23:41:58.189Z"
-  },
-  {
-    "id": "ec-68343f0ad7a28857",
-    "cities": [
-      "Hong Kong"
-    ],
-    "category": "Other",
-    "title": "Po Leung Kuk Inno Makethon",
-    "org": "HKUST Entrepreneurship Center",
-    "tags": [],
-    "status": "Unknown",
-    "deadline": "2026-12-30T15:59:59Z",
-    "deadlineLabel": "30 Dec 2026 - 23:59",
-    "sourceUrl": "https://ec.hkust.edu.hk/events/po-leung-kuk-inno-makethon",
-    "verified": "2026-12-17T23:41:58.189Z"
-  },
-  {
-    "id": "ec-c2a3a528d812538f",
-    "cities": [
-      "Hong Kong"
-    ],
-    "category": "Hackathons",
-    "title": "IOT Data Hackathon 2027",
-    "org": "HKUST Entrepreneurship Center",
-    "tags": [],
-    "status": "Unknown",
-    "deadline": "2026-12-20T15:59:59Z",
-    "deadlineLabel": "20 Dec 2026 - 23:59",
-    "sourceUrl": "https://ec.hkust.edu.hk/events/iot-data-hackathon-2027",
-    "verified": "2026-12-17T23:41:58.189Z"
   },
   {
     "id": "cuhk-8514c23534b03367",
@@ -232,7 +97,7 @@
     "deadlineLabel": "19 October 2026",
     "registrationUrl": "https://www.gonghangbei.com/",
     "sourceUrl": "https://kto.cuhk.edu.hk/en/news-events/events/others/the-1st-hong-kong-university-fintech-innovation-competition",
-    "verified": "2026-12-17T23:41:58.153Z"
+    "verified": "2026-12-18T23:46:22.992Z"
   },
   {
     "id": "hkust-02262e266a31555c",
@@ -245,7 +110,7 @@
     "tags": [],
     "status": "Unknown",
     "sourceUrl": "https://calendar.hkust.edu.hk/events/quantum-matter-workshop-series-quantum-materials-and-emergent-phenomena",
-    "verified": "2026-12-17T23:41:57.540Z"
+    "verified": "2026-12-18T23:46:22.552Z"
   },
   {
     "id": "cuhk-ea5e6faf7689899b",
@@ -262,7 +127,112 @@
     "eligibility": "】 參賽主體須為在本屆大賽報名截止前尚未注冊企業的團隊，或已注冊但融資階段未超過兩輪（即種子輪、天使輪）的初創企業。 【",
     "registrationUrl": "https://fairylakecompetition.cuhk.edu.cn/home",
     "sourceUrl": "https://kto.cuhk.edu.hk/en/news-events/events/others/fairy-lake-2026",
-    "verified": "2026-12-17T23:41:57.916Z"
+    "verified": "2026-12-18T23:46:22.740Z"
+  },
+  {
+    "id": "cse-3a361a6f14eaa6ab",
+    "cities": [
+      "Hong Kong"
+    ],
+    "category": "Internships",
+    "title": "2027 Quantitative Developer Intern, Hong Kong",
+    "org": "Millennium Capital Management (Hong Kong) Limited",
+    "tags": [],
+    "status": "Unknown",
+    "deadline": "2026-11-25T23:59:59+08:00",
+    "deadlineLabel": "2026-11-25",
+    "sourceUrl": "https://cse.hkust.edu.hk/ug/career/service/internship/Password_Only/app/index.php/job/3623",
+    "verified": "2026-12-18T23:46:22.713Z"
+  },
+  {
+    "id": "cse-91f760e6dbfe62ad",
+    "cities": [
+      "Hong Kong"
+    ],
+    "category": "Internships",
+    "title": "2027 Applied AI Engineer Intern, Hong Kong",
+    "org": "Millennium Capital Management (Hong Kong) Limited",
+    "tags": [],
+    "status": "Unknown",
+    "deadline": "2026-11-25T23:59:59+08:00",
+    "deadlineLabel": "2026-11-25",
+    "sourceUrl": "https://cse.hkust.edu.hk/ug/career/service/internship/Password_Only/app/index.php/job/3625",
+    "verified": "2026-12-18T23:46:22.713Z"
+  },
+  {
+    "id": "cse-f14f024111b20b0d",
+    "cities": [
+      "Hong Kong"
+    ],
+    "category": "Internships",
+    "title": "2027 Quantitative Researcher Intern, Hong Kong",
+    "org": "Millennium Capital Management (Hong Kong) Limited",
+    "tags": [],
+    "status": "Unknown",
+    "deadline": "2026-11-25T23:59:59+08:00",
+    "deadlineLabel": "2026-11-25",
+    "sourceUrl": "https://cse.hkust.edu.hk/ug/career/service/internship/Password_Only/app/index.php/job/3624",
+    "verified": "2026-12-18T23:46:22.713Z"
+  },
+  {
+    "id": "cse-369338abb8efbbd2",
+    "cities": [
+      "Hong Kong"
+    ],
+    "category": "Internships",
+    "title": "2027 Hong Kong Spring Internship Program",
+    "org": "Ernst & Young Group Limited",
+    "tags": [],
+    "status": "Unknown",
+    "deadline": "2026-11-30T23:59:59+08:00",
+    "deadlineLabel": "2026-11-30",
+    "sourceUrl": "https://cse.hkust.edu.hk/ug/career/service/internship/Password_Only/app/index.php/job/3628",
+    "verified": "2026-12-18T23:46:22.713Z"
+  },
+  {
+    "id": "cse-9f31ec9b9f5d62f5",
+    "cities": [
+      "Hong Kong"
+    ],
+    "category": "Internships",
+    "title": "Technology Intern - Hong Kong - 2027",
+    "org": "Marshall Wace",
+    "tags": [],
+    "status": "Unknown",
+    "deadline": "2027-01-31T23:59:59+08:00",
+    "deadlineLabel": "2027-01-31",
+    "sourceUrl": "https://cse.hkust.edu.hk/ug/career/service/internship/Password_Only/app/index.php/job/3670",
+    "verified": "2026-12-18T23:46:22.713Z"
+  },
+  {
+    "id": "cse-a3a7c0ae70dceed1",
+    "cities": [
+      "Hong Kong"
+    ],
+    "category": "Internships",
+    "title": "Quant Developer Intern - Hong Kong 2027",
+    "org": "Marshall Wace",
+    "tags": [],
+    "status": "Unknown",
+    "deadline": "2027-01-31T23:59:59+08:00",
+    "deadlineLabel": "2027-01-31",
+    "sourceUrl": "https://cse.hkust.edu.hk/ug/career/service/internship/Password_Only/app/index.php/job/3671",
+    "verified": "2026-12-18T23:46:22.713Z"
+  },
+  {
+    "id": "cse-fdae1da67526133c",
+    "cities": [
+      "Hong Kong"
+    ],
+    "category": "Internships",
+    "title": "Arcadis 2027 Project Management Summer Intern (Hong Kong)",
+    "org": "Arcadis",
+    "tags": [],
+    "status": "Unknown",
+    "deadline": "2027-01-11T23:59:59+08:00",
+    "deadlineLabel": "2027-01-11",
+    "sourceUrl": "https://cse.hkust.edu.hk/ug/career/service/internship/Password_Only/app/index.php/job/3700",
+    "verified": "2026-12-18T23:46:22.713Z"
   },
   {
     "id": "cuhk-66b063a475cce337",
@@ -278,112 +248,7 @@
     "deadlineLabel": "30 November 2026",
     "registrationUrl": "https://awnjufzky2h.feishu.cn/share/base/form/shrcn9Y3Mawe4TYgMH4FiIq3aYe",
     "sourceUrl": "https://kto.cuhk.edu.hk/en/news-events/events/others/the-changjiang-cup-2026-global-ai-protein-design-challenge",
-    "verified": "2026-12-17T23:41:57.680Z"
-  },
-  {
-    "id": "cse-3a361a6f14eaa6ab",
-    "cities": [
-      "Hong Kong"
-    ],
-    "category": "Internships",
-    "title": "2027 Quantitative Developer Intern, Hong Kong",
-    "org": "Millennium Capital Management (Hong Kong) Limited",
-    "tags": [],
-    "status": "Unknown",
-    "deadline": "2026-11-25T23:59:59+08:00",
-    "deadlineLabel": "2026-11-25",
-    "sourceUrl": "https://cse.hkust.edu.hk/ug/career/service/internship/Password_Only/app/index.php/job/3623",
-    "verified": "2026-12-17T23:41:57.668Z"
-  },
-  {
-    "id": "cse-91f760e6dbfe62ad",
-    "cities": [
-      "Hong Kong"
-    ],
-    "category": "Internships",
-    "title": "2027 Applied AI Engineer Intern, Hong Kong",
-    "org": "Millennium Capital Management (Hong Kong) Limited",
-    "tags": [],
-    "status": "Unknown",
-    "deadline": "2026-11-25T23:59:59+08:00",
-    "deadlineLabel": "2026-11-25",
-    "sourceUrl": "https://cse.hkust.edu.hk/ug/career/service/internship/Password_Only/app/index.php/job/3625",
-    "verified": "2026-12-17T23:41:57.668Z"
-  },
-  {
-    "id": "cse-f14f024111b20b0d",
-    "cities": [
-      "Hong Kong"
-    ],
-    "category": "Internships",
-    "title": "2027 Quantitative Researcher Intern, Hong Kong",
-    "org": "Millennium Capital Management (Hong Kong) Limited",
-    "tags": [],
-    "status": "Unknown",
-    "deadline": "2026-11-25T23:59:59+08:00",
-    "deadlineLabel": "2026-11-25",
-    "sourceUrl": "https://cse.hkust.edu.hk/ug/career/service/internship/Password_Only/app/index.php/job/3624",
-    "verified": "2026-12-17T23:41:57.668Z"
-  },
-  {
-    "id": "cse-369338abb8efbbd2",
-    "cities": [
-      "Hong Kong"
-    ],
-    "category": "Internships",
-    "title": "2027 Hong Kong Spring Internship Program",
-    "org": "Ernst & Young Group Limited",
-    "tags": [],
-    "status": "Unknown",
-    "deadline": "2026-11-30T23:59:59+08:00",
-    "deadlineLabel": "2026-11-30",
-    "sourceUrl": "https://cse.hkust.edu.hk/ug/career/service/internship/Password_Only/app/index.php/job/3628",
-    "verified": "2026-12-17T23:41:57.668Z"
-  },
-  {
-    "id": "cse-9f31ec9b9f5d62f5",
-    "cities": [
-      "Hong Kong"
-    ],
-    "category": "Internships",
-    "title": "Technology Intern - Hong Kong - 2027",
-    "org": "Marshall Wace",
-    "tags": [],
-    "status": "Unknown",
-    "deadline": "2027-01-31T23:59:59+08:00",
-    "deadlineLabel": "2027-01-31",
-    "sourceUrl": "https://cse.hkust.edu.hk/ug/career/service/internship/Password_Only/app/index.php/job/3670",
-    "verified": "2026-12-17T23:41:57.668Z"
-  },
-  {
-    "id": "cse-a3a7c0ae70dceed1",
-    "cities": [
-      "Hong Kong"
-    ],
-    "category": "Internships",
-    "title": "Quant Developer Intern - Hong Kong 2027",
-    "org": "Marshall Wace",
-    "tags": [],
-    "status": "Unknown",
-    "deadline": "2027-01-31T23:59:59+08:00",
-    "deadlineLabel": "2027-01-31",
-    "sourceUrl": "https://cse.hkust.edu.hk/ug/career/service/internship/Password_Only/app/index.php/job/3671",
-    "verified": "2026-12-17T23:41:57.668Z"
-  },
-  {
-    "id": "cse-fdae1da67526133c",
-    "cities": [
-      "Hong Kong"
-    ],
-    "category": "Internships",
-    "title": "Arcadis 2027 Project Management Summer Intern (Hong Kong)",
-    "org": "Arcadis",
-    "tags": [],
-    "status": "Unknown",
-    "deadline": "2027-01-11T23:59:59+08:00",
-    "deadlineLabel": "2027-01-11",
-    "sourceUrl": "https://cse.hkust.edu.hk/ug/career/service/internship/Password_Only/app/index.php/job/3700",
-    "verified": "2026-12-17T23:41:57.668Z"
+    "verified": "2026-12-18T23:46:22.484Z"
   },
   {
     "id": "hku-tec-9f442197e8ba1974",
@@ -400,7 +265,7 @@
     "deadlineLabel": "21 November 2025",
     "sourceUrl": "https://hkclubs.samsung.com/hk_en/offer/solvefortomorrow2025/",
     "evidenceUrl": "https://tec.hku.hk/competitions/",
-    "verified": "2026-12-17T23:41:56.214Z"
+    "verified": "2026-12-18T23:46:20.744Z"
   },
   {
     "id": "hku-tec-0367df7c8a16b263",
@@ -417,41 +282,7 @@
     "deadlineLabel": "6 January 2026",
     "sourceUrl": "https://www.hktechathon.com/en",
     "evidenceUrl": "https://tec.hku.hk/competitions/",
-    "verified": "2026-12-17T23:41:56.214Z"
-  },
-  {
-    "id": "hku-tec-801f0e7c0b920045",
-    "cities": [
-      "Hong Kong"
-    ],
-    "category": "Other",
-    "title": "Samsung Solve for Tomorrow 2026",
-    "org": "HKU Techno-Entrepreneurship Core",
-    "eligibility": "Hong Kong primary, secondary, and tertiary students. Teams of 2 to 5 students from the same institution",
-    "tags": [],
-    "status": "Closed",
-    "deadline": "2026-11-13T15:59:59.000Z",
-    "deadlineLabel": "13 November 2026",
-    "sourceUrl": "https://www.samsung.com/hk/offer/solvefortomorrow/",
-    "evidenceUrl": "https://tec.hku.hk/competitions/",
-    "verified": "2026-12-17T23:41:56.214Z"
-  },
-  {
-    "id": "hku-tec-26ec56780b36b195",
-    "cities": [
-      "Hong Kong"
-    ],
-    "category": "Other",
-    "title": "Global Student Entrepreneur Awards",
-    "org": "HKU Techno-Entrepreneurship Core",
-    "eligibility": "University/tertiary students who own/operate a business. Business must have operated for at least 6 consecutive months. Minimum US$500 in revenue or US$1,000 in investment.",
-    "tags": [],
-    "status": "Closed",
-    "deadline": "2026-11-04T15:59:59.000Z",
-    "deadlineLabel": "4 November 2026",
-    "sourceUrl": "https://eonetwork.org/gsea/",
-    "evidenceUrl": "https://tec.hku.hk/competitions/",
-    "verified": "2026-12-17T23:41:56.214Z"
+    "verified": "2026-12-18T23:46:20.744Z"
   },
   {
     "id": "hku-tec-c1e053e4a5d30503",
@@ -468,7 +299,7 @@
     "deadlineLabel": "26 October 2026",
     "sourceUrl": "https://hksec.hk/zh/homepage-zh/",
     "evidenceUrl": "https://tec.hku.hk/competitions/",
-    "verified": "2026-12-17T23:41:56.214Z"
+    "verified": "2026-12-18T23:46:20.744Z"
   },
   {
     "id": "hku-tec-654c2d3d389be375",
@@ -485,7 +316,7 @@
     "deadlineLabel": "18 October 2026",
     "sourceUrl": "https://www.gonghangbei.com/",
     "evidenceUrl": "https://tec.hku.hk/competitions/",
-    "verified": "2026-12-17T23:41:56.214Z"
+    "verified": "2026-12-18T23:46:20.744Z"
   },
   {
     "id": "hku-tec-d9fd8fb3f8177a7b",
@@ -502,7 +333,7 @@
     "deadlineLabel": "4 August 2026",
     "sourceUrl": "https://mp.weixin.qq.com/s/TF9w28jNRzIhSbZ-vusF3w",
     "evidenceUrl": "https://tec.hku.hk/competitions/",
-    "verified": "2026-12-17T23:41:56.214Z"
+    "verified": "2026-12-18T23:46:20.744Z"
   },
   {
     "id": "hku-tec-d07c45300cc44684",
@@ -519,7 +350,7 @@
     "deadlineLabel": "20 July 2026",
     "sourceUrl": "https://icta.itda.hk/",
     "evidenceUrl": "https://tec.hku.hk/competitions/",
-    "verified": "2026-12-17T23:41:56.214Z"
+    "verified": "2026-12-18T23:46:20.744Z"
   },
   {
     "id": "hku-tec-2e50295360e224cc",
@@ -536,7 +367,7 @@
     "deadlineLabel": "30 March 2026",
     "sourceUrl": "https://www.hkchallengeplus.com/en/application-info/",
     "evidenceUrl": "https://tec.hku.hk/competitions/",
-    "verified": "2026-12-17T23:41:56.214Z"
+    "verified": "2026-12-18T23:46:20.744Z"
   },
   {
     "id": "hku-tec-9e5ce7e933057db7",
@@ -553,7 +384,41 @@
     "deadlineLabel": "2 March 2026",
     "sourceUrl": "https://tec.hku.hk/event/cupp2026/",
     "evidenceUrl": "https://tec.hku.hk/competitions/",
-    "verified": "2026-12-17T23:41:56.214Z"
+    "verified": "2026-12-18T23:46:20.744Z"
+  },
+  {
+    "id": "hku-tec-801f0e7c0b920045",
+    "cities": [
+      "Hong Kong"
+    ],
+    "category": "Other",
+    "title": "Samsung Solve for Tomorrow 2026",
+    "org": "HKU Techno-Entrepreneurship Core",
+    "eligibility": "Hong Kong primary, secondary, and tertiary students. Teams of 2 to 5 students from the same institution",
+    "tags": [],
+    "status": "Closed",
+    "deadline": "2026-11-13T15:59:59.000Z",
+    "deadlineLabel": "13 November 2026",
+    "sourceUrl": "https://www.samsung.com/hk/offer/solvefortomorrow/",
+    "evidenceUrl": "https://tec.hku.hk/competitions/",
+    "verified": "2026-12-18T23:46:20.744Z"
+  },
+  {
+    "id": "hku-tec-26ec56780b36b195",
+    "cities": [
+      "Hong Kong"
+    ],
+    "category": "Other",
+    "title": "Global Student Entrepreneur Awards",
+    "org": "HKU Techno-Entrepreneurship Core",
+    "eligibility": "University/tertiary students who own/operate a business. Business must have operated for at least 6 consecutive months. Minimum US$500 in revenue or US$1,000 in investment.",
+    "tags": [],
+    "status": "Closed",
+    "deadline": "2026-11-04T15:59:59.000Z",
+    "deadlineLabel": "4 November 2026",
+    "sourceUrl": "https://eonetwork.org/gsea/",
+    "evidenceUrl": "https://tec.hku.hk/competitions/",
+    "verified": "2026-12-18T23:46:20.744Z"
   },
   {
     "id": "hku-tec-6aa365cbd83a9bb8",
@@ -570,7 +435,7 @@
     "deadlineLabel": "28 February 2027",
     "sourceUrl": "https://www.hultprize.org/en/register/",
     "evidenceUrl": "https://tec.hku.hk/competitions/",
-    "verified": "2026-12-17T23:41:56.214Z"
+    "verified": "2026-12-18T23:46:20.744Z"
   },
   {
     "id": "hku-tec-4cbf6c840fc616a9",
@@ -585,7 +450,142 @@
     "status": "Open",
     "sourceUrl": "https://www.jumpstarter.hk/",
     "evidenceUrl": "https://tec.hku.hk/competitions/",
-    "verified": "2026-12-17T23:41:56.214Z"
+    "verified": "2026-12-18T23:46:20.744Z"
+  },
+  {
+    "id": "ec-bfc660a4790a6c18",
+    "cities": [
+      "Hong Kong"
+    ],
+    "category": "Other",
+    "title": "全国大学生电子商务“创新、创意及创业”挑战赛（简称三创赛）",
+    "org": "HKUST Entrepreneurship Center",
+    "tags": [],
+    "status": "Unknown",
+    "deadline": "2027-01-20T15:59:59Z",
+    "deadlineLabel": "20 Jan 2027 - 23:59",
+    "sourceUrl": "https://ec.hkust.edu.hk/events/quanguodaxueshengdianzishangwuchuangxinchuangyijichuangyetiaozhansaijianchengsanchuangsai",
+    "verified": "2026-12-18T23:46:20.716Z"
+  },
+  {
+    "id": "ec-a6fe377b16d19b51",
+    "cities": [
+      "Hong Kong"
+    ],
+    "category": "Other",
+    "title": "YDC Dare To Change Business Pitch Competition",
+    "org": "HKUST Entrepreneurship Center",
+    "tags": [],
+    "status": "Unknown",
+    "deadline": "2027-01-29T09:00:00Z",
+    "deadlineLabel": "29 Jan 2027 - 17:00",
+    "sourceUrl": "https://ec.hkust.edu.hk/events/ydc-dare-change-business-pitch-competition-0",
+    "verified": "2026-12-18T23:46:20.716Z"
+  },
+  {
+    "id": "ec-d5f4352f0d0fc03f",
+    "cities": [
+      "Hong Kong"
+    ],
+    "category": "Other",
+    "title": "HKUST Dream Builder",
+    "org": "HKUST Entrepreneurship Center",
+    "tags": [],
+    "status": "Unknown",
+    "deadline": "2026-12-27T15:59:59Z",
+    "deadlineLabel": "27 Dec 2026 - 23:59",
+    "sourceUrl": "https://ec.hkust.edu.hk/events/hkust-dream-builder",
+    "verified": "2026-12-18T23:46:20.716Z"
+  },
+  {
+    "id": "ec-19715a36f51791f7",
+    "cities": [
+      "Hong Kong"
+    ],
+    "category": "Other",
+    "title": "Chan Dang Foundation Social Entrepreneurship Award",
+    "org": "HKUST Entrepreneurship Center",
+    "tags": [],
+    "status": "Unknown",
+    "deadline": "2026-12-27T15:59:59Z",
+    "deadlineLabel": "27 Dec 2026 - 23:59",
+    "sourceUrl": "https://ec.hkust.edu.hk/events/chan-dang-foundation-social-entrepreneurship-award-0",
+    "verified": "2026-12-18T23:46:20.716Z"
+  },
+  {
+    "id": "ec-3b30c011bfce67d3",
+    "cities": [
+      "Hong Kong"
+    ],
+    "category": "Other",
+    "title": "MIT Climate & Energy PRIZE",
+    "org": "HKUST Entrepreneurship Center",
+    "tags": [],
+    "status": "Unknown",
+    "deadline": "2027-01-04T15:59:59Z",
+    "deadlineLabel": "04 Jan 2027 - 23:59",
+    "sourceUrl": "https://ec.hkust.edu.hk/events/mit-climate-energy-prize",
+    "verified": "2026-12-18T23:46:20.716Z"
+  },
+  {
+    "id": "ec-2af38915c6e92d8f",
+    "cities": [
+      "Hong Kong"
+    ],
+    "category": "Other",
+    "title": "Hong Kong Techathon+ 11th Edition",
+    "org": "HKUST Entrepreneurship Center",
+    "tags": [],
+    "status": "Unknown",
+    "deadline": "2027-01-11T15:59:59Z",
+    "deadlineLabel": "11 Jan 2027 - 23:59",
+    "sourceUrl": "https://ec.hkust.edu.hk/events/hong-kong-techathon-11th-edition",
+    "verified": "2026-12-18T23:46:20.716Z"
+  },
+  {
+    "id": "ec-68343f0ad7a28857",
+    "cities": [
+      "Hong Kong"
+    ],
+    "category": "Other",
+    "title": "Po Leung Kuk Inno Makethon",
+    "org": "HKUST Entrepreneurship Center",
+    "tags": [],
+    "status": "Unknown",
+    "deadline": "2026-12-30T15:59:59Z",
+    "deadlineLabel": "30 Dec 2026 - 23:59",
+    "sourceUrl": "https://ec.hkust.edu.hk/events/po-leung-kuk-inno-makethon",
+    "verified": "2026-12-18T23:46:20.716Z"
+  },
+  {
+    "id": "ec-c2a3a528d812538f",
+    "cities": [
+      "Hong Kong"
+    ],
+    "category": "Hackathons",
+    "title": "IOT Data Hackathon 2027",
+    "org": "HKUST Entrepreneurship Center",
+    "tags": [],
+    "status": "Unknown",
+    "deadline": "2026-12-20T15:59:59Z",
+    "deadlineLabel": "20 Dec 2026 - 23:59",
+    "sourceUrl": "https://ec.hkust.edu.hk/events/iot-data-hackathon-2027",
+    "verified": "2026-12-18T23:46:20.716Z"
+  },
+  {
+    "id": "ec-74dc61f1825db4bf",
+    "cities": [
+      "Hong Kong"
+    ],
+    "category": "Other",
+    "title": "EF Hult Prize At HKUST 2027",
+    "org": "HKUST Entrepreneurship Center",
+    "tags": [],
+    "status": "Unknown",
+    "deadline": "2027-01-21T15:59:59Z",
+    "deadlineLabel": "21 Jan 2027 - 23:59",
+    "sourceUrl": "https://ec.hkust.edu.hk/events/ef-hult-prize-hkust-2027",
+    "verified": "2026-12-18T23:46:20.716Z"
   },
   {
     "id": "hackertrip-7bdd726c61993c3a",
@@ -595,12 +595,11 @@
     "category": "Hackathons",
     "title": "GOSIM Shenzhen 2026 智能体软件工厂黑客松",
     "org": "HackerTrip",
-    "date": "Sep 7 – Oct 17, 2026",
-    "startDate": "2026-09-07",
+    "date": "Sep 7 – Oct 17, 20269月7日 – 10月17日",
     "tags": [],
     "status": "Closed",
     "sourceUrl": "https://hackertrip.space/hackathon/ht-d2be1b09ff",
-    "verified": "2026-12-17T23:41:55.016Z"
+    "verified": "2026-12-18T23:46:19.587Z"
   },
   {
     "id": "hackertrip-dd3a5f60626a5cd3",
@@ -610,12 +609,11 @@
     "category": "Hackathons",
     "title": "GOSIM 巡天智能体黑客松（Agentic Observer）",
     "org": "HackerTrip",
-    "date": "Oct 1–17, 2026",
-    "startDate": "2026-10-01",
+    "date": "Oct 1–17, 202610月1–17日",
     "tags": [],
     "status": "Closed",
     "sourceUrl": "https://hackertrip.space/hackathon/ht-9161c5",
-    "verified": "2026-12-17T23:41:55.016Z"
+    "verified": "2026-12-18T23:46:19.587Z"
   },
   {
     "id": "hackertrip-2ad8b2b14c7d79ac",
@@ -625,12 +623,11 @@
     "category": "Hackathons",
     "title": "进化酒馆·攻壳机动队主题 Agent 黑客松",
     "org": "HackerTrip",
-    "date": "Sep 21–24, 2026",
-    "startDate": "2026-09-21",
+    "date": "Sep 21–24, 20269月21–24日",
     "tags": [],
     "status": "Closed",
     "sourceUrl": "https://hackertrip.space/hackathon/ht-agent-7d217b3a",
-    "verified": "2026-12-17T23:41:55.016Z"
+    "verified": "2026-12-18T23:46:19.587Z"
   },
   {
     "id": "hackertrip-cb650275fe3f8e1b",
@@ -640,12 +637,11 @@
     "category": "Hackathons",
     "title": "BAYTECH国际湾区创科节「极客黑客松」",
     "org": "HackerTrip",
-    "date": "Sep 19–20, 2026",
-    "startDate": "2026-09-19",
+    "date": "Sep 19–20, 20269月19–20日",
     "tags": [],
     "status": "Closed",
     "sourceUrl": "https://hackertrip.space/hackathon/ht-baytech-2e196c3b",
-    "verified": "2026-12-17T23:41:55.016Z"
+    "verified": "2026-12-18T23:46:19.587Z"
   },
   {
     "id": "hackertrip-cbbeb66e19098f42",
@@ -655,12 +651,11 @@
     "category": "Hackathons",
     "title": "EonveraX Builders’  Day",
     "org": "HackerTrip",
-    "date": "Sep 12–13, 2026",
-    "startDate": "2026-09-12",
+    "date": "Sep 12–13, 20269月12–13日",
     "tags": [],
     "status": "Closed",
     "sourceUrl": "https://hackertrip.space/hackathon/ht-eonverax-builder-688fb5e6",
-    "verified": "2026-12-17T23:41:55.016Z"
+    "verified": "2026-12-18T23:46:19.587Z"
   },
   {
     "id": "hackertrip-c96592c4800a0163",
@@ -670,12 +665,11 @@
     "category": "Hackathons",
     "title": "REBUILD-Z × GEIA AI 黑客松 S2",
     "org": "HackerTrip",
-    "date": "Sep 8–11, 2026",
-    "startDate": "2026-09-08",
+    "date": "Sep 8–11, 20269月8–11日",
     "tags": [],
     "status": "Closed",
     "sourceUrl": "https://hackertrip.space/hackathon/mp-d6dc5a103a5679140ff1c2b9",
-    "verified": "2026-12-17T23:41:55.016Z"
+    "verified": "2026-12-18T23:46:19.587Z"
   },
   {
     "id": "hackertrip-723a3466e44da7c7",
@@ -685,12 +679,11 @@
     "category": "Hackathons",
     "title": "Anker 首届黑客松挑战赛",
     "org": "HackerTrip",
-    "date": "Sep 7 – Oct 17, 2026",
-    "startDate": "2026-09-07",
+    "date": "Sep 7 – Oct 17, 20269月7日 – 10月17日",
     "tags": [],
     "status": "Closed",
     "sourceUrl": "https://hackertrip.space/hackathon/ht-anker2026",
-    "verified": "2026-12-17T23:41:55.016Z"
+    "verified": "2026-12-18T23:46:19.587Z"
   },
   {
     "id": "hackertrip-a487022cb7302d03",
@@ -700,12 +693,11 @@
     "category": "Hackathons",
     "title": "创业能力AI+OPC训练营",
     "org": "HackerTrip",
-    "date": "Oct 17 – Nov 8, 2026",
-    "startDate": "2026-10-17",
+    "date": "Oct 17 – Nov 8, 202610月17日 – 11月8日",
     "tags": [],
     "status": "Closed",
     "sourceUrl": "https://hackertrip.space/hackathon/ht-ai-opc-27f220b0",
-    "verified": "2026-12-17T23:41:55.016Z"
+    "verified": "2026-12-18T23:46:19.587Z"
   },
   {
     "id": "hackertrip-7f72483ff814a62d",
@@ -715,12 +707,11 @@
     "category": "Hackathons",
     "title": "深圳 Solar 黑客之家 Solar Hacker House Shenzhen",
     "org": "HackerTrip",
-    "date": "Oct 9–11, 2026",
-    "startDate": "2026-10-09",
+    "date": "Oct 9–11, 202610月9–11日",
     "tags": [],
     "status": "Closed",
     "sourceUrl": "https://hackertrip.space/hackathon/ht-aa21e54a53",
-    "verified": "2026-12-17T23:41:55.016Z"
+    "verified": "2026-12-18T23:46:19.587Z"
   },
   {
     "id": "hackertrip-fc16c17d1a7a45f5",
@@ -730,12 +721,11 @@
     "category": "Hackathons",
     "title": "OJO Buildathon 2026 · 宠物黑客松",
     "org": "HackerTrip",
-    "date": "Oct 18–18, 2026",
-    "startDate": "2026-10-18",
+    "date": "Oct 18–18, 202610月18日",
     "tags": [],
     "status": "Closed",
     "sourceUrl": "https://hackertrip.space/hackathon/ht-ojo-buildathon-2-19e548e9",
-    "verified": "2026-12-17T23:41:55.016Z"
+    "verified": "2026-12-18T23:46:19.587Z"
   },
   {
     "id": "hackertrip-3d8c863dea5afc33",
@@ -745,41 +735,11 @@
     "category": "Hackathons",
     "title": "2026硬件黑客松（极客营）",
     "org": "HackerTrip",
-    "date": "Dec 2–6, 2026",
-    "startDate": "2026-12-02",
+    "date": "Dec 2–6, 202612月2–6日",
     "tags": [],
     "status": "Closed",
     "sourceUrl": "https://hackertrip.space/hackathon/ht-2026-2beb1cb6",
-    "verified": "2026-12-17T23:41:55.016Z"
-  },
-  {
-    "id": "hackertrip-a43444acd377319d",
-    "cities": [
-      "Shenzhen"
-    ],
-    "category": "Hackathons",
-    "title": "Delin Residency十周驻场共创计划（深圳）",
-    "org": "HackerTrip",
-    "date": "Nov 1, 2026 – Jan 9, 2027",
-    "tags": [],
-    "status": "Unknown",
-    "sourceUrl": "https://hackertrip.space/hackathon/ht-delin-residency-564a235f",
-    "verified": "2026-12-17T23:41:55.016Z"
-  },
-  {
-    "id": "hackertrip-fd1b56a78255a275",
-    "cities": [
-      "Shenzhen"
-    ],
-    "category": "Hackathons",
-    "title": "知乎黑客松 S3 · 湾区共创季",
-    "org": "HackerTrip",
-    "date": "Dec 5–19, 2026",
-    "startDate": "2026-12-05",
-    "tags": [],
-    "status": "Unknown",
-    "sourceUrl": "https://hackertrip.space/hackathon/ht-zhihu-hackathon-s3-2026-70b182e3",
-    "verified": "2026-12-17T23:41:55.016Z"
+    "verified": "2026-12-18T23:46:19.587Z"
   },
   {
     "id": "hackertrip-bd8258ceb95cfb75",
@@ -789,12 +749,39 @@
     "category": "Hackathons",
     "title": "2W奖金池｜10小时AI黑客松@muShenzhen",
     "org": "HackerTrip",
-    "date": "Dec 13–13, 2026",
-    "startDate": "2026-12-13",
+    "date": "Dec 13–13, 202612月13日",
     "tags": [],
     "status": "Closed",
     "sourceUrl": "https://hackertrip.space/hackathon/ht-mushenzhen-poi-2026-5bdc0231",
-    "verified": "2026-12-17T23:41:55.016Z"
+    "verified": "2026-12-18T23:46:19.587Z"
+  },
+  {
+    "id": "hackertrip-a43444acd377319d",
+    "cities": [
+      "Shenzhen"
+    ],
+    "category": "Hackathons",
+    "title": "Delin Residency十周驻场共创计划（深圳）",
+    "org": "HackerTrip",
+    "date": "Nov 1, 2026 – Jan 9, 202711月1日 – 2027年1月9日",
+    "tags": [],
+    "status": "Unknown",
+    "sourceUrl": "https://hackertrip.space/hackathon/ht-delin-residency-564a235f",
+    "verified": "2026-12-18T23:46:19.587Z"
+  },
+  {
+    "id": "hackertrip-fd1b56a78255a275",
+    "cities": [
+      "Shenzhen"
+    ],
+    "category": "Hackathons",
+    "title": "知乎黑客松 S3 · 湾区共创季",
+    "org": "HackerTrip",
+    "date": "Dec 5–19, 202612月5–19日",
+    "tags": [],
+    "status": "Unknown",
+    "sourceUrl": "https://hackertrip.space/hackathon/ht-zhihu-hackathon-s3-2026-70b182e3",
+    "verified": "2026-12-18T23:46:19.587Z"
   },
   {
     "id": "ec-5ac482582d5e8b66",
@@ -1376,5 +1363,20 @@
       }
     ],
     "endsAt": "2026-12-16T14:30:00+08:00"
+  },
+  {
+    "id": "ec-376b9c98a7db9500",
+    "cities": [
+      "Hong Kong"
+    ],
+    "category": "Other",
+    "title": "2027 Rice Business Plan Competition",
+    "org": "HKUST Entrepreneurship Center",
+    "tags": [],
+    "status": "Unknown",
+    "deadline": "2027-01-29T15:59:00Z",
+    "deadlineLabel": "29 Jan 2027 - 23:59",
+    "sourceUrl": "https://ec.hkust.edu.hk/events/2027-rice-business-plan-competition",
+    "verified": "2026-12-17T23:41:58.189Z"
   }
 ]
